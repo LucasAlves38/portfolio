@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfólio - Lucas Alves Almeida</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Meu Portfólio</h2>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#redes">Redes sociais</a>
+        </nav>
+    </header>
+
+    <!-- INÍCIO -->
+
+    <section class="inicio" id="inicio">
+
+        <div class="texto">
+
+            <h1>
+                Olá, eu sou
+                <span>Lucas Alves Almeida</span>
+            </h1>
+
+            <h2>Seja bem-vindo ao meu portfólio!</h2>
+
+            <p>
+                Este é meu espaço pessoal, onde você pode
+                conhecer um pouco mais sobre mim,
+                meus gostos e minhas atividades favoritas.
+            </p>
+
+            <button class="botao" onclick="mostrarSobre()">
+                Conheça-me
+            </button>
+
+        </div>
+
+        <div class="foto">
+
+            <img src=""
+                 alt="">
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE MIM -->
+
+    <section id="sobre" class="sobre">
+
+        <h2>Sobre mim</h2>
+
+        <p>
+             Olá! Meu nome é Lucas Alves Almeida.
+        Gosto de tocar trompete, ouvir música e sair
+        com meus amigos.
+
+        Também gosto de andar de moto, bicicleta
+        e passear pela cidade, principalmente à noite.
+
+        Não gosto muito de ficar em casa, prefiro
+        sair, me divertir e aproveitar meu tempo livre
+        com meus amigos e minha família.
+        </p>
+
+    </section>
+
+    <!-- REDES SOCIAIS -->
+
+    <section id="redes" class="redes">
+
+        <h2>Minhas redes sociais</h2>
+
+        <p>
+            Me acompanhe nas redes sociais
+            e conheça um pouco mais sobre mim!
+        </p>
+
+        <div class="botoes-redes">
+
+            <a href="https://www.instagram.com/lucas1l_/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="botao instagram">
+                📸 Instagram: @lucas1l_
+            </a>
+
+            <a href="https://github.com/LucasAlves38"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="botao github">
+                💻 Meu GitHub
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <p>© 2026 - Lucas Alves Almeida</p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function mostrarSobre() {
+
+            const sobre = document.getElementById("sobre");
+
+            if (sobre.style.display === "block") {
+
+                sobre.style.display = "none";
+
+            } else {
+
+                sobre.style.display = "block";
+
+                sobre.scrollIntoView({
+                    behavior: "smooth"
+                });
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
