@@ -9,6 +9,16 @@
     <title>Portfólio - Lucas Alves Almeida</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
 </head>
 
 <body>
@@ -22,8 +32,6 @@
             <a href="#redes">Redes sociais</a>
         </nav>
     </header>
-
-    <!-- INÍCIO -->
 
     <section class="inicio" id="inicio">
 
@@ -42,7 +50,7 @@
                 meus gostos e minhas atividades favoritas.
             </p>
 
-            <button class="botao" onclick="mostrarSobre()">
+            <button class="botao" onclick="mostrarConteudo()">
                 Conheça-me
             </button>
 
@@ -50,37 +58,33 @@
 
         <div class="foto">
 
-            <img src=""
-                 alt="">
+            <img src="" alt="">
 
         </div>
 
     </section>
 
-    <!-- SOBRE MIM -->
-
-    <section id="sobre" class="sobre">
+    <section id="sobre" class="sobre" hidden>
 
         <h2>Sobre mim</h2>
 
         <p>
-             Olá! Meu nome é Lucas Alves Almeida.
-        Gosto de tocar trompete, ouvir música e sair
-        com meus amigos.
+            Olá! Meu nome é Lucas Alves Almeida.
 
-        Também gosto de andar de moto, bicicleta
-        e passear pela cidade, principalmente à noite.
+            Gosto de tocar trompete, ouvir música e sair
+            com meus amigos.
 
-        Não gosto muito de ficar em casa, prefiro
-        sair, me divertir e aproveitar meu tempo livre
-        com meus amigos e minha família.
+            Também gosto de andar de moto, bicicleta
+            e passear pela cidade, principalmente à noite.
+
+            Não gosto muito de ficar em casa, prefiro
+            sair, me divertir e aproveitar meu tempo livre
+            com meus amigos e minha família.
         </p>
 
     </section>
 
-    <!-- REDES SOCIAIS -->
-
-    <section id="redes" class="redes">
+    <section id="redes" class="redes" hidden>
 
         <h2>Minhas redes sociais</h2>
 
@@ -91,7 +95,7 @@
 
         <div class="botoes-redes">
 
-            <a href="https://www.instagram.com/lucas1l_/"
+            <a href="https://www.instagram.com/lucas1l/"
                target="_blank"
                rel="noopener noreferrer"
                class="botao instagram">
@@ -109,40 +113,41 @@
 
     </section>
 
-    <!-- RODAPÉ -->
-
     <footer>
 
         <p>© 2026 - Lucas Alves Almeida</p>
 
     </footer>
 
-    <!-- JAVASCRIPT -->
-
     <script>
 
-        function mostrarSobre() {
+        function mostrarConteudo() {
 
             const sobre = document.getElementById("sobre");
+            const redes = document.getElementById("redes");
 
-            if (sobre.style.display === "block") {
+            sobre.hidden = false;
+            redes.hidden = false;
 
-                sobre.style.display = "none";
+            requestAnimationFrame(() => {
 
-            } else {
+                requestAnimationFrame(() => {
 
-                sobre.style.display = "block";
+                    sobre.classList.add("visivel");
+                    redes.classList.add("visivel");
 
-                sobre.scrollIntoView({
-                    behavior: "smooth"
+                    sobre.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+
                 });
 
-            }
+            });
 
         }
 
     </script>
 
 </body>
-
 </html>

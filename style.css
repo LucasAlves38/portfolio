@@ -3,259 +3,214 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
 body {
-    background-color: #C8C5BE;
-    color: #303030;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d0cdc7;
+    color: #292929;
 }
 
-/* CABEÇALHO */
-
 header {
-    background-color: #303030;
-    color: white;
-    padding: 20px 8%;
+    width: 100%;
+    padding: 25px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: #c4c1bb;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
 }
 
 nav a {
-    color: white;
     text-decoration: none;
-    margin-left: 20px;
+    color: #292929;
+    font-size: 16px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: #C8C5BE;
+    color: #777;
 }
-
-/* INÍCIO */
 
 .inicio {
     min-height: 85vh;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
-    padding: 50px 10%;
-    gap: 40px;
-    background-color: #C8C5BE;
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.texto {
+    max-width: 850px;
 }
 
 .texto h1 {
-    font-size: 40px;
-    margin-bottom: 15px;
+    font-size: 42px;
+    margin-bottom: 20px;
 }
 
 .texto h1 span {
-    color: #444444;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 800;
 }
 
 .texto h2 {
-    margin-bottom: 20px;
-    color: #444444;
+    font-size: 23px;
+    margin-bottom: 15px;
 }
 
 .texto p {
-    max-width: 450px;
+    font-size: 16px;
     line-height: 1.6;
     margin-bottom: 25px;
 }
 
 .botao {
-    background-color: #303030;
+    display: inline-block;
+    padding: 14px 27px;
+    background-color: #242424;
     color: white;
-    padding: 12px 25px;
-    border-radius: 5px;
     text-decoration: none;
     border: none;
+    border-radius: 9px;
+    font-size: 15px;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .botao:hover {
-    background-color: #444444;
-}
-
-/* FOTO */
-
-.foto img {
-    width: 280px;
-    height: 280px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 6px solid #444444;
-}
-
-/* SEÇÕES */
-
-section:not(.inicio) {
-    padding: 60px 10%;
-    text-align: center;
-}
-
-section h2 {
-    margin-bottom: 25px;
-    font-size: 30px;
+    background-color: #000;
+    transform: translateY(-3px);
 }
 
 .sobre,
-.projetos {
-    background-color: #444444;
-    color: white;
+.redes {
+    padding: 80px 12%;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.sobre {
+    background-color: #c4c1bb;
+}
+
+.sobre h2,
+.redes h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
 .sobre p {
-    max-width: 650px;
+    max-width: 850px;
     margin: auto;
-    line-height: 1.8;
-    color: #C8C5BE;
-}
-
-/* CARDS */
-
-.cards {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.card {
-    background-color: #303030;
-    color: white;
-    padding: 25px 50px;
-    border-radius: 8px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    background-color: #444444;
-    transform: translateY(-5px);
-}
-
-/* REDES SOCIAIS */
-
-.redes {
-    background-color: #C8C5BE;
-    text-align: center;
-    color: #303030;
-}
-
-.redes h2 {
-    color: #303030;
-    margin-bottom: 15px;
+    font-size: 18px;
+    line-height: 1.9;
 }
 
 .redes p {
-    color: #444444;
+    font-size: 17px;
     margin-bottom: 30px;
-    line-height: 1.6;
+}
+
+.sobre.visivel,
+.redes.visivel {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .botoes-redes {
     display: flex;
     justify-content: center;
-    align-items: center;
     gap: 20px;
     flex-wrap: wrap;
-    margin-top: 25px;
-}
-
-.botoes-redes a {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    width: 220px;
-    min-height: 50px;
-    padding: 14px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: bold;
-    transition: all 0.3s ease;
 }
 
 .instagram {
-    background-color: #444444;
-    color: white;
+    background-color: #242424;
+}
+
+.instagram:hover {
+    background-color: #000;
 }
 
 .github {
-    background-color: #303030;
-    color: white;
+    background-color: #242424;
 }
 
-.instagram:hover,
 .github:hover {
-    background-color: #303030;
-    transform: translateY(-4px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    background-color: #000;
 }
-
-/* CONTATO */
-
-.contato {
-    background-color: #444444;
-    color: white;
-    line-height: 2;
-}
-
-/* RODAPÉ */
 
 footer {
-    background-color: #303030;
+    background-color: #292929;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 25px;
+    font-size: 14px;
 }
 
-/* RESPONSIVIDADE */
+[hidden] {
+    display: none !important;
+}
 
 @media (max-width: 768px) {
 
     header {
         flex-direction: column;
         gap: 20px;
+        padding: 20px;
     }
 
     nav {
-        display: flex;
+        gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
-    }
-
-    nav a {
-        margin: 0;
     }
 
     .inicio {
-        flex-direction: column-reverse;
-        text-align: center;
+        min-height: 80vh;
+        padding: 40px 6%;
     }
 
     .texto h1 {
         font-size: 30px;
     }
 
-    .foto img {
-        width: 220px;
-        height: 220px;
+    .texto h2 {
+        font-size: 20px;
+    }
+
+    .sobre,
+    .redes {
+        padding: 60px 7%;
+    }
+
+    .sobre h2,
+    .redes h2 {
+        font-size: 27px;
+    }
+
+    .sobre p {
+        font-size: 16px;
     }
 
     .botoes-redes {
         flex-direction: column;
-        gap: 15px;
+        align-items: center;
     }
-
-    .botoes-redes a {
-        width: 100%;
-        max-width: 280px;
-    }
-
 }
